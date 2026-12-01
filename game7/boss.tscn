@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://birorjaf7130i"]
+
+[ext_resource type="Script" uid="uid://b3hvbal3u6073" path="res://boss.gd" id="2_xniv1"]
+[ext_resource type="Texture2D" uid="uid://ccbeng8yavyju" path="res://img/BIGBOSS-OOYAMA.png" id="3_whgpf"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23820"]
+size = Vector2(119, 87)
+
+[node name="APPLE" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(86, 89)
+script = ExtResource("2_xniv1")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+position = Vector2(-16.5, -11)
+scale = Vector2(0.82258064, 0.82258064)
+texture = ExtResource("3_whgpf")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+position = Vector2(-14.5, -3.5)
+shape = SubResource("RectangleShape2D_23820")
