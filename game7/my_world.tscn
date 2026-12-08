@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://6ru2snsux161" path="res://my_world.gd" id="2_1u75a"]
 [ext_resource type="Texture2D" uid="uid://bukssi1gl46mx" path="res://img/MEGAIBARAKI.png" id="3_ildj8"]
 [ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://boss.tscn" id="res://boss.tscn"]
-[ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://hanako.tscn" id="res://hanako.tscn"]
+[ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://kobun.tscn" id="res://hanako.tscn"]
 [ext_resource type="PackedScene" uid="uid://bolsvtcgscjtr" path="res://kabekou.tscn" id="res://kabekou.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
@@ -14,11 +14,36 @@ script = ExtResource("2_1u75a")
 position = Vector2(-2, 5)
 texture = ExtResource("3_ildj8")
 
-[node name="TARO" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://kabekou.tscn")]
-position = Vector2(405, 361)
+[node name="kabekowasimaru" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://kabekou.tscn")]
+position = Vector2(446, 533)
 
-[node name="HANAKO" parent="." index="3" unique_id=92951619 instance=ExtResource("res://hanako.tscn")]
-position = Vector2(174, 295)
+[node name="kobun1" parent="." index="3" unique_id=92951619 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(479, 162)
+scale = Vector2(0.3, 0.3)
 
-[node name="APPLE" parent="." index="4" unique_id=1165585310 instance=ExtResource("res://boss.tscn")]
-position = Vector2(422, 228)
+[node name="kobun2" parent="." index="4" unique_id=431330514 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(403.00003, 162)
+scale = Vector2(0.3, 0.3)
+
+[node name="kobun3" parent="." index="5" unique_id=423098881 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(554, 165)
+scale = Vector2(0.3, 0.3)
+
+[node name="kobun4" parent="." index="6" unique_id=1198276748 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(626, 164)
+scale = Vector2(0.3, 0.3)
+
+[node name="kobun5" parent="." index="7" unique_id=2022062578 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(257, 166)
+scale = Vector2(0.3, 0.3)
+
+[node name="kobun6" parent="." index="8" unique_id=723898377 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(699, 165)
+scale = Vector2(0.3, 0.3)
+
+[node name="kobun7" parent="." index="9" unique_id=1006881823 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(328.00003, 162)
+scale = Vector2(0.3, 0.3)
+
+[node name="APPLE" parent="." index="10" unique_id=1165585310 instance=ExtResource("res://boss.tscn")]
+position = Vector2(459, 67)
