@@ -14,8 +14,8 @@ script = ExtResource("1_y7k74")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1194224246]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1284.0
+offset_bottom = 734.0
 texture = ExtResource("2_oyqm6")
 
 [node name="Label" type="Label" parent="." unique_id=1923895947]
@@ -24,12 +24,13 @@ offset_left = 414.0
 offset_top = 248.0
 offset_right = 478.0
 offset_bottom = 271.0
+scale = Vector2(8, 8)
 text = "壁壊し丸"
 
 [node name="Button" type="Button" parent="." unique_id=48525944]
 layout_mode = 0
-offset_left = 421.0
-offset_top = 346.0
-offset_right = 477.0
-offset_bottom = 377.0
+offset_left = 617.0
+offset_top = 511.0
+offset_right = 673.0
+offset_bottom = 542.0
 text = "START"
