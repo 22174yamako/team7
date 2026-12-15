@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bpyevpyu03sxt"]
 
-[ext_resource type="Script" uid="uid://cbviujvw5i1se" path="res://actor.gd" id="1_hr3hk"]
+[ext_resource type="Script" uid="uid://bubhy7mfgyl63" path="res://actor.gd" id="1_hr3hk"]
 
 [node name="Actor" type="Area2D" unique_id=1239789849]
 collision_mask = 4294967295
