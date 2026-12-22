@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://boss.tscn" id="res://boss.tscn"]
 [ext_resource type="PackedScene" uid="uid://bolsvtcgscjtr" path="res://kabekou.tscn" id="res://kabekou.tscn"]
 [ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://kobun.tscn" id="res://kobun.tscn"]
+[ext_resource type="PackedScene" uid="uid://svbuwmcwu87w" path="res://kuronuri.tscn" id="res://kuronuri.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
 [node name="MyWorld" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
@@ -15,212 +16,215 @@ position = Vector2(-2, 5)
 scale = Vector2(1.4475447, 1.1742043)
 texture = ExtResource("3_ildj8")
 
-[node name="kabekowasimaru" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://kabekou.tscn")]
+[node name="kuronuri" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://kuronuri.tscn")]
+position = Vector2(1082, 517)
+
+[node name="kabekowasimaru" parent="." index="3" unique_id=1848958707 instance=ExtResource("res://kabekou.tscn")]
 position = Vector2(684, 641)
 
-[node name="kobun1" parent="." index="3" unique_id=92951619 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun1" parent="." index="4" unique_id=92951619 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(259, 136)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun2" parent="." index="4" unique_id=431330514 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun2" parent="." index="5" unique_id=431330514 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(181, 134)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun3" parent="." index="5" unique_id=423098881 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun3" parent="." index="6" unique_id=423098881 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(339, 137)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun4" parent="." index="6" unique_id=1198276748 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun4" parent="." index="7" unique_id=1198276748 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(422, 139)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun5" parent="." index="7" unique_id=2022062578 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun5" parent="." index="8" unique_id=2022062578 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(25, 129)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun6" parent="." index="8" unique_id=723898377 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun6" parent="." index="9" unique_id=723898377 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(498, 139)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun15" parent="." index="9" unique_id=763670265 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun15" parent="." index="10" unique_id=763670265 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(579, 141)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun16" parent="." index="10" unique_id=1397176857 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun16" parent="." index="11" unique_id=1397176857 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(660, 141)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun17" parent="." index="11" unique_id=144629755 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun17" parent="." index="12" unique_id=144629755 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(738, 141)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun18" parent="." index="12" unique_id=1605263060 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun18" parent="." index="13" unique_id=1605263060 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(816, 141)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun19" parent="." index="13" unique_id=173982494 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun19" parent="." index="14" unique_id=173982494 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(880, 141)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun20" parent="." index="14" unique_id=625198322 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun20" parent="." index="15" unique_id=625198322 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(581, 226)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun21" parent="." index="15" unique_id=1363362809 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun21" parent="." index="16" unique_id=1363362809 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(662, 226)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun22" parent="." index="16" unique_id=1746122267 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun22" parent="." index="17" unique_id=1746122267 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(740, 226)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun23" parent="." index="17" unique_id=238131412 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun23" parent="." index="18" unique_id=238131412 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(818, 226)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun24" parent="." index="18" unique_id=1159176852 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun24" parent="." index="19" unique_id=1159176852 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(882, 226)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun7" parent="." index="19" unique_id=1006881823 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun7" parent="." index="20" unique_id=1006881823 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(104, 133)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun8" parent="." index="20" unique_id=1420272435 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun8" parent="." index="21" unique_id=1420272435 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(261, 225)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun9" parent="." index="21" unique_id=847913993 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun9" parent="." index="22" unique_id=847913993 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(183, 223)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun10" parent="." index="22" unique_id=597539495 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun10" parent="." index="23" unique_id=597539495 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(341, 226)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun11" parent="." index="23" unique_id=1426528093 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun11" parent="." index="24" unique_id=1426528093 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(422, 228)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun12" parent="." index="24" unique_id=231021906 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun12" parent="." index="25" unique_id=231021906 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(27, 218)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun13" parent="." index="25" unique_id=2022601731 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun13" parent="." index="26" unique_id=2022601731 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(500, 228)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun14" parent="." index="26" unique_id=436062321 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun14" parent="." index="27" unique_id=436062321 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(106, 222)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun25" parent="." index="27" unique_id=320015733 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun25" parent="." index="28" unique_id=320015733 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(266, 305)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun26" parent="." index="28" unique_id=525972357 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun26" parent="." index="29" unique_id=525972357 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(188, 303)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun27" parent="." index="29" unique_id=2013987887 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun27" parent="." index="30" unique_id=2013987887 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(346, 306)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun28" parent="." index="30" unique_id=1932173638 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun28" parent="." index="31" unique_id=1932173638 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(429, 308)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun29" parent="." index="31" unique_id=71276314 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun29" parent="." index="32" unique_id=71276314 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(32, 298)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun30" parent="." index="32" unique_id=1114934814 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun30" parent="." index="33" unique_id=1114934814 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(505, 308)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun31" parent="." index="33" unique_id=2146813617 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun31" parent="." index="34" unique_id=2146813617 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(586, 310)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun32" parent="." index="34" unique_id=1322236901 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun32" parent="." index="35" unique_id=1322236901 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(667, 310)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun33" parent="." index="35" unique_id=493816681 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun33" parent="." index="36" unique_id=493816681 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(745, 310)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun34" parent="." index="36" unique_id=773379577 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun34" parent="." index="37" unique_id=773379577 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(823, 310)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun35" parent="." index="37" unique_id=614442399 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun35" parent="." index="38" unique_id=614442399 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(887, 310)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun36" parent="." index="38" unique_id=629661876 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun36" parent="." index="39" unique_id=629661876 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1119, 234)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun37" parent="." index="39" unique_id=494644657 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun37" parent="." index="40" unique_id=494644657 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1200, 234)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun38" parent="." index="40" unique_id=2077521724 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun38" parent="." index="41" unique_id=2077521724 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1278, 234)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun49" parent="." index="41" unique_id=1031240040 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun49" parent="." index="42" unique_id=1031240040 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1114, 325)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun50" parent="." index="42" unique_id=1368899118 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun50" parent="." index="43" unique_id=1368899118 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1195, 325)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun51" parent="." index="43" unique_id=284470260 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun51" parent="." index="44" unique_id=284470260 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1273, 325)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun39" parent="." index="44" unique_id=1445586927 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun39" parent="." index="45" unique_id=1445586927 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(972, 327)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun40" parent="." index="45" unique_id=1237571871 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun40" parent="." index="46" unique_id=1237571871 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1036, 327)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun41" parent="." index="46" unique_id=1376246786 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun41" parent="." index="47" unique_id=1376246786 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(111, 302)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun42" parent="." index="47" unique_id=1918477346 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun42" parent="." index="48" unique_id=1918477346 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1185, 150)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun43" parent="." index="48" unique_id=589232168 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun43" parent="." index="49" unique_id=589232168 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1107, 148)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun44" parent="." index="49" unique_id=118403776 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun44" parent="." index="50" unique_id=118403776 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1265, 151)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun45" parent="." index="50" unique_id=1804078685 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun45" parent="." index="51" unique_id=1804078685 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(960, 236)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun46" parent="." index="51" unique_id=1805805758 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun46" parent="." index="52" unique_id=1805805758 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(951, 143)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun47" parent="." index="52" unique_id=1150113819 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun47" parent="." index="53" unique_id=1150113819 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1038, 236)
 scale = Vector2(0.3, 0.3)
 
-[node name="kobun48" parent="." index="53" unique_id=1332589936 instance=ExtResource("res://kobun.tscn")]
+[node name="kobun48" parent="." index="54" unique_id=1332589936 instance=ExtResource("res://kobun.tscn")]
 position = Vector2(1030, 147)
 scale = Vector2(0.3, 0.3)
 
-[node name="APPLE" parent="." index="54" unique_id=1165585310 instance=ExtResource("res://boss.tscn")]
+[node name="APPLE" parent="." index="55" unique_id=1165585310 instance=ExtResource("res://boss.tscn")]
 position = Vector2(672, 55)

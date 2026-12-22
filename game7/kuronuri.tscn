@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://svbuwmcwu87w"]
+
+[ext_resource type="Script" uid="uid://bb2515ogx5ts2" path="res://kuronuri.gd" id="2_f8xtu"]
+[ext_resource type="Texture2D" uid="uid://bb4k4h7sp467e" path="res://img/KURONURI.png" id="3_3obul"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vpd8l"]
+size = Vector2(283, 105)
+
+[node name="kuronuri" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(12, 15)
+script = ExtResource("2_f8xtu")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+texture = ExtResource("3_3obul")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+position = Vector2(-1.5, -3.5)
+shape = SubResource("RectangleShape2D_vpd8l")
