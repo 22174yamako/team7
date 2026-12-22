@@ -1,11 +1,12 @@
 extends Control
 
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	$Button.pressed.connect(_on_start_pressed)
+@export var game_scene_path: String = "res://my_world.tscn"
+var _is_changing: bool = false
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _on_start_pressed() -> void:
-	get_tree().change_scene_to_file("res://my_world.tscn")
+func _unhandled_input(event: InputEvent) -> void:
+	if _is_changing:
+		return
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_SPACE:
+		_is_changing = true
+		get_tree().change_scene_to_file(game_scene_path)
